@@ -6,7 +6,7 @@ An automated, 12V off-grid motion-tracking spotlight driven by a Raspberry Pi Ze
 
 - **Brain:** Raspberry Pi Zero 2 WH (Python control environment)
 - **Sensor Array:** HC-SR501 pyroelectric PIR sensors arranged in a custom 3D-printed octagonal housing for near-omnidirectional coverage.
-- **Actuation:** Yahbooom 2-DOF metal servo gimbal powered via a MakerFocus 16-channel PWM driver (12-bit resolution, utilizing I2C communication to offload timing from the Pi OS).
+- **Actuation:** Yahboom 2-DOF metal servo gimbal powered via a MakerFocus 16-channel PWM driver (12-bit resolution, utilizing I2C communication to offload timing from the Pi OS).
 - **Power & Isolation:** 12V DC input stepped down to a stable 5V rail via an XL4015 DC-DC buck converter. The high-draw lamp circuit is switched through a 10A optocoupler-isolated relay to prevent inductive kickback and protect the Raspberry Pi GPIO pins.
 
 ## Repository Scripts
